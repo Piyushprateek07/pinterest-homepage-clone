@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pinterest — Find your next idea</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+    <a class="brand" href="#top" aria-label="Pinterest home">
+        <span class="brand-mark">P</span><span>Pinterest</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+        <a href="#ideas">Explore</a>
+        <a href="#about">About</a>
+        <a href="#business">Businesses</a>
+        <a href="#create">Create</a>
+        <a href="#news">News</a>
+    </nav>
+
+    <div class="account-actions">
+        <a class="button button-red" href="#login">Log in</a>
+        <a class="button button-gray" href="#signup">Sign up</a>
+    </div>
+</header>
+
+<main id="top">
+    <section class="hero" id="ideas">
+        <div class="hero-copy">
+            <p class="eyebrow">A little inspiration goes a long way</p>
+            <h1>Create the life<br>you love on Pinterest</h1>
+            <p>Discover ideas for every part of your life, and save the ones you love.</p>
+            <div class="hero-actions">
+                <a class="button button-red" href="#signup">Join Pinterest for free</a>
+                <a class="button button-outline" href="#login">I already have an account</a>
+            </div>
+        </div>
+
+        <div class="hero-art" aria-label="A collage of ideas to inspire your next project">
+            <div class="pin pin-large photo-sun"><span>little moments, big colour</span></div>
+            <div class="pin photo-room"><span>make room for slow mornings</span></div>
+            <div class="pin photo-food"><span>something lovely to share</span></div>
+            <div class="pin photo-fashion"><span>your next favourite look</span></div>
+            <div class="pin photo-flowers"><span>grow a little joy</span></div>
+            <div class="floating-search">
+                <span class="search-icon">⌕</span> cosy home ideas
+                <span class="sparkle">✦</span>
+            </div>
+        </div>
+
+        <a class="scroll-cue" href="#about" aria-label="Scroll to explore">
+            <span>⌄</span>
+        </a>
+    </section>
+
+    <section class="feature feature-skin" id="about">
+        <div class="feature-art skin-art">
+            <div class="skin-title">bold lip<br><small>find your shade</small></div>
+            <div class="lip lip-one"></div>
+            <div class="lip lip-two"></div>
+            <div class="lip lip-three"></div>
+            <div class="tone-picker">
+                <b>Search by skin tone</b>
+                <div class="tones">
+                    <i></i><i></i><i></i><i></i><i></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-copy">
+            <p class="eyebrow">Ideas that feel like you</p>
+            <h2>Bring your favourite ideas to life</h2>
+            <p>With Pinterest, you can unlock tools that spark your creativity and help you find more inspiration.</p>
+            <a class="button button-red" href="#signup">Join Pinterest</a>
+        </div>
+    </section>
+
+    <section class="feature feature-reverse" id="business">
+        <div class="feature-art board-art">
+            <div class="board-label">Earthy space inspo <span>•••</span></div>
+            <div class="board-grid">
+                <div class="board-img room-one"></div>
+                <div class="board-img room-two"></div>
+                <div class="board-img room-three"></div>
+                <div class="board-img room-four"></div>
+            </div>
+            <div class="avatars"><i>J</i><i>M</i><i>+</i></div>
+        </div>
+
+        <div class="feature-copy">
+            <p class="eyebrow">Make it together</p>
+            <h2>Collaborate with group boards</h2>
+            <p>Visualise your ideas with others using a Pinterest account.</p>
+            <a class="button button-red" href="#signup">Join Pinterest</a>
+        </div>
+    </section>
+
+    <section class="feature feature-visual">
+        <div class="feature-art fashion-art">
+            <div class="model-head"></div>
+            <div class="model-body"></div>
+            <div class="tag tag-one">Cherry red</div>
+            <div class="tag tag-two">Knit sweater</div>
+            <div class="tag tag-three">Preppy look</div>
+            <div class="scan">⌕</div>
+        </div>
+
+        <div class="feature-copy">
+            <p class="eyebrow">Find more in every image</p>
+            <h2>Search visually with images</h2>
+            <p>Search for objects within an image to find more styles you’ll love.</p>
+            <a class="button button-red" href="#signup">Join Pinterest</a>
+        </div>
+    </section>
+
+    <section class="signup-section" id="signup">
+        <div class="signup-intro">
+            <p class="eyebrow">Your next idea is waiting</p>
+            <h2>Sign up to get your ideas</h2>
+            <p>Discover more of what you love.</p>
+        </div>
+
+        <div class="signup-card">
+            <div class="card-brand"><span class="brand-mark">P</span></div>
+            <h3>Welcome to Pinterest</h3>
+            <p class="muted">Join Pinterest for free to discover more ideas</p>
+
+            <form>
+                <label>
+                    Email address
+                    <input type="email" placeholder="Email address">
+                </label>
+
+                <label>
+                    Password
+                    <input type="password" placeholder="Create a password">
+                </label>
+
+                <small>Use 8 or more letters, numbers and symbols</small>
+
+                <label>
+                    Date of birth
+                    <input type="text" placeholder="DD / MM / YYYY">
+                </label>
+
+                <button class="button button-red" type="button">Continue</button>
+            </form>
+
+            <div class="or"><span></span>OR<span></span></div>
+            <button class="google" type="button"><b>G</b> Continue with Google</button>
+            <p class="fineprint">Already have an account? <a href="#login">Log in</a></p>
+            <p class="fineprint">
+                By continuing, you agree to Pinterest's
+                <a href="#terms">Terms of Service</a> and acknowledge you've read our
+                <a href="#privacy">Privacy Policy</a>.
+            </p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <a class="brand" href="#top"><span class="brand-mark">P</span><span>Pinterest</span></a>
+
+    <div>
+        <b>Get the app</b>
+        <a href="#ios">iOS</a>
+        <a href="#android">Android</a>
+    </div>
+
+    <div>
+        <b>Quick links</b>
+        <a href="#ideas">Explore</a>
+        <a href="#shop">Shop</a>
+        <a href="#help">Help Centre</a>
+    </div>
+
+    <div>
+        <b>Policies</b>
+        <a href="#terms">Terms of Service</a>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#notice">Non-user notice</a>
+    </div>
+
+    <small>© 2026 Pinterest</small>
+</footer>
+</body>
+</html>
